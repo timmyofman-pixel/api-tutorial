@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How to Call the Dog CEO API</title>
-    <!-- Pico CSS -->
+    
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.classless.min.css">
-    <!-- Custom Component Stylesheets -->
+    
     <link rel="stylesheet" href="css/container.css">
     <link rel="stylesheet" href="css/card.css">
     <link rel="stylesheet" href="css/style.css">
@@ -15,6 +15,7 @@
     <main class="container">
         <h1>How to Call the Dog CEO API</h1>
 
+        
         <section class="card">
             <h2>Step 1 — The URL is the request</h2>
             <img src="images/raw-json.png" alt="The dog.ceo response as one unbroken line of raw text">
@@ -24,6 +25,13 @@
   "message": "https://images.dog.ceo/breeds/hound-afghan/n02088094_2062.jpg",
   "status": "success"
 }</code></pre>
+        </section>
+
+        
+        <section class="card">
+            <h2>Raw JSON is one long line</h2>
+            <p>When fetching data from an API, the server returns a raw JSON response without formatting. Reading individual properties becomes much easier once formatted into a proper object structure.</p>
+            <pre><code>{"message":"https:\/\/images.dog.ceo\/breeds\/hound-afghan\/n02088094_2062.jpg","status":"success"}</code></pre>
         </section>
     </main>
 </body>
